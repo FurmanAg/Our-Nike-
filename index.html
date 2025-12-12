@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="src/style.css" />
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>app-vite</title>
+  </head>
+  <body>
+    <div id="app">
+      <!-- HEADER -->
+      <header id="header">
+        <div class="logo-container">
+          <span class="logo-text">C&R</span>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#home" class="active" data-key="home">Головна</a></li>
+            <li><a href="#products" data-key="models">Моделі</a></li>
+            <li><a href="#gallery" data-key="gallery">Галерея</a></li>
+            <li><a href="#reviews" data-key="reviews">Відгуки</a></li>
+            <li><a href="#order" class="order-btn" data-key="order">Замовити</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switch">
+          <span class="active" data-lang="ua">UA</span>
+          <span>/</span>
+          <span data-lang="en">EN</span>
+        </div>
+      </header>
+
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+          <h1>ColoRawe</h1>
+          <h2 data-key="hero-subtitle">Your Dream Nike</h2>
+          <p data-key="hero-text">На цьому сайті ви можете знайти кастомні кросівки Nike вашої  
+            <br>мрії. Оригінальна компанія не може створити такі красиві 
+            <br>кросівки, як ми. Успіхів у пошуку свого шляху у світі кастомних кросівок.</p>
+          <button class="btn-primary order-btn" data-key="order-nike">Замовити Nike</button>
+        </div>
+        <div class="hero-image" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 300'%3E%3Cdefs%3E%3ClinearGradient id='grad1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%2300E5E6;stop-opacity:1'/%3E%3Cstop offset='50%25' style='stop-color:%239A76F9;stop-opacity:1'/%3E%3Cstop offset='100%25' style='stop-color:%23CC5EC2;stop-opacity:1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23grad1)' d='M50,150 Q100,50 200,100 T400,150 L450,250 Q350,200 250,220 T50,250 Z'/%3E%3Cellipse cx='250' cy='150' rx='180' ry='80' fill='%23ffffff' opacity='0.3'/%3E%3C/svg%3E" alt="Nike Sneaker">
+        </div>
+      </section>
+
+      <!-- ПРОДУКТИ -->
+      <section class="products-section" id="products">
+        <h2 class="section-title" data-aos="fade-up" data-key="choose-model">Оберіть модель</h2>
+        <div id="productsGrid" class="products-grid"></div>
+        <div class="loading">
+          <div class="spinner"></div> Завантаження моделей...
+        </div>
+      </section>
+
+      <!-- ГАЛЕРЕЯ -->
+      <section class="gallery-slider" id="gallery">
+        <h2 class="section-title" data-aos="fade-up" data-key="gallery-title">Галерея</h2>
+        
+        <div class="slider-container">
+          <div class="slider">
+            <div class="slides">
+              <div class="slide active">
+                <img src="/Photo/AIR+JORDAN+1+MID.avif" alt="Custom Nike 1">
+              </div>
+              <div class="slide">
+                <img src="/Photo/AIR+JORDAN+1+MID (2).avif" alt="Custom Nike 2">
+              </div>
+              <div class="slide">
+                <img src="/Photo/AIR+JORDAN+1+MID (1).avif" alt="Custom Nike 3">
+              </div>
+              <div class="slide">
+                <img src="/Photo/AIR+JORDAN+1+MID (1).avif" alt="Custom Nike 4">
+              </div>
+            </div>
+            
+            <button class="slide-btn prev">❮</button>
+            <button class="slide-btn next">❯</button>
+          </div>
+
+          <div class="thumbnails">
+            <img src="/Photo/AIR+JORDAN+1+MID.avif" class="thumbnail active" alt="thumb 1">
+            <img src="/Photo/AIR+JORDAN+1+MID (2).avif" class="thumbnail" alt="thumb 2">
+            <img src="/Photo/AIR+JORDAN+1+MID (1).avif" class="thumbnail" alt="thumb 3">
+            <img src="/Photo/AIR+JORDAN+1+MID (1).avif" class="thumbnail" alt="thumb 4">
+          </div>
+        </div>
+      </section>
+
+      <!-- ВІДГУКИ -->
+      <section class="reviews-section" id="reviews">
+        <h2 class="section-title" data-aos="fade-up" data-key="reviews-title">Відгуки</h2>
+        <div class="reviews-grid">
+          <div class="review-card" data-aos="fade-up" data-aos-delay="100">
+            <p>Кросівки дуже зручні і добре пофарбовані, за рік нічого не стерлося. Рекомендую всім!</p>
+            <div class="reviewer">
+              <img src="/card/Ellipse1.png" alt="John">
+              <div class="reviewer-info">
+                <h4>John Miller</h4>
+                <p>З нами з 2025</p>
+              </div>
+            </div>
+          </div>
+          <div class="review-card" data-aos="fade-up" data-aos-delay="200">
+            <p>Я дуже задоволена цією кольоровою схемою. Вони підходять до всього мого одягу.</p>
+            <div class="reviewer">
+              <img src="/card/Ellipse2.png" alt="Elizabeth">
+              <div class="reviewer-info">
+                <h4>Olivia Lee</h4>
+                <p>З нами з 2024</p>
+              </div>
+            </div>
+          </div>
+          <div class="review-card" data-aos="fade-up" data-aos-delay="300">
+            <p>Якраз те, що потрібно для вечірки. Я активно їх використовую, фарба супер.</p>
+            <div class="reviewer">
+              <img src="/card/Ellipse3.png" alt="Tom">
+              <div class="reviewer-info">
+                <h4>Tom Merkury</h4>
+                <p>З нами з 2025</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- МОДАЛКА ЗАМОВЛЕННЯ -->
+      <div class="modal" id="orderModal">
+        <div class="modal-content">
+          <span class="close-modal">×</span>
+          <h2 data-key="order-title">Замовлення кастомного дизайну</h2>
+          <form id="orderForm">
+            <div class="form-group">
+              <input type="email" placeholder="Ваш email" required>
+            </div>
+            <div class="form-group">
+              <input type="text" placeholder="Країна" required>
+            </div>
+            <div class="form-group">
+              <input type="text" placeholder="Місто" required>
+            </div>
+            <div class="form-group">
+              <input type="text" placeholder="Адреса" required>
+            </div>
+            <button type="submit" class="btn-primary" style="width: 100%;" data-key="order-nike">Замовити Nike</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- FOOTER -->
+      <footer id="order">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3 data-key="questions">Питання?</h3>
+            <p>maxmelencuk2011@gmail.com</p>
+          </div>
+          <div class="footer-section">
+            <h3 data-key="cooperation">Співпраця</h3>
+            <p>Імейл Георгія:</p>
+          </div>
+          <div class="footer-section">
+            <h3 data-key="advertising">Реклама</h3>
+            <p>Butsandckross@gmail.com</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2025 ColoRawe. Усі права захищені | Ukraine</p>
+        </div>
+      </footer>
+
+      <!-- SCRIPTS -->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+      <script>
+        AOS.init({ duration: 800, once: true });
+      </script>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
